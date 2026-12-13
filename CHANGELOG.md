@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.13](https://github.com/compliance-framework/gooci/compare/v0.0.12...v0.0.13) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update go toolchain directive to v1.27.5 [security] ([#34](https://github.com/compliance-framework/gooci/issues/34)) ([1243778](https://github.com/compliance-framework/gooci/commit/1243778f8ca3f7803547b55b712a3df5f7c7a094))
+
 ## [0.0.12](https://github.com/compliance-framework/gooci/compare/v0.0.11...v0.0.12) (2026-11-24)
 
 
