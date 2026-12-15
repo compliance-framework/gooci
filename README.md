@@ -16,14 +16,14 @@ where it runs.
 
 Using `go install`
 ```shell
-go install github.com/compliance-framework/gooci@0.0.2
+go install github.com/compliance-framework/gooci@v0.0.12
 ```
 
 From source
 ```shell
 # Build from source
-git clone git@github.com:compliance-framework/goreleaser-oci.git
-cd goreleaser-oci
+git clone git@github.com:compliance-framework/gooci.git
+cd gooci
 go mod download
 go build -o gooci main.go
 sudo cp gooci /usr/local/bin
